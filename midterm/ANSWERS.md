@@ -138,3 +138,18 @@ Users will interact with the digital twin through an interactive map interface w
 **What are the expected outcomes?**
 
 The digital twin is expected to provide tourists with a better understanding of the architectural characteristics, historical significance and geographical accessibility of Ghana's heritage sites before undertaking a physical visit. It will support informed travel decisions by allowing users to compare alternative routes and estimated travel times. Additionally, the Ghana Museums and Monuments Board and other tourism institutions can use the platform to promote heritage tourism, support digital documentation and increase public awareness of Ghana's cultural heritage.
+
+
+## ADDITIONAL INFORMATION
+
+### Weekly Plan
+
+| Week | Planned work and evidence | Fallback |
+| :--- | :--- | :--- |
+| **14–20 Dec** | Submit the plan by 16 December at 17:00. | Resolve data restrictions with the coordinator. |
+| **21–27 Dec** | Gather images of the selected heritage buildings and organise them for modelling. | Model areas with insufficient photographic coverage manually. |
+| **28 Dec–3 Jan** | Refine the GLB model, verify its geographical placement and test the desktop viewer. | Reduce mesh complexity and texture size. |
+| **4–10 Jan** | Calculate routes, test speed assumptions and check both API collections. | Repair network gaps and retest a smaller area. |
+| **11–17 Jan** | Integrate 3D views, historical information and routes. Conduct user testing and an offline test. | Prioritise the local map and core journeys. |
+| **18–24 Jan** | Record the demonstration for the presentation by 22 January at 17:00. | Use the recorded demonstration if live rendering fails. |
+| **25–29 Jan** | Check credits and reproducibility. Submit the final project by 29 January at 17:00. | Document incomplete functionalities and limitations. |
