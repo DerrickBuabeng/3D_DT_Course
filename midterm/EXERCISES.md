@@ -118,7 +118,7 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise A5 result](figures/track-a/a5_result.mp4)
+[Watch Exercise A5 Video](figures/track-a/a5_result.mp4)
 
 _Optional: link to an output file or online result._
 
