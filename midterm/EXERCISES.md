@@ -114,7 +114,7 @@ _Optional: link to an output file or online result._
 
   This exercise is directly relevant to my final project because OpenStreetMap will be one of my main sources of geographical data. I will use it to obtain building footprints, surrounding buildings and road networks connecting Accra to the selected heritage sites. The filtering techniques acquired from this exercise will help me identify relevant road features for network analysis and prepare the geographical context surrounding the heritage buildings.
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: Twinmotion
 
 **Result**
 
@@ -142,38 +142,3 @@ _Optional: link to an output file or online result._
 
 ---
 
-## Track B – advanced
-
-### Exercise B1: Cross-domain digital twin
-
-**Result**
-
-![Exercise B1 result](figures/track-b/b1_result.png)
-
-_Optional: link to your code, an output file or an online result._
-
-**Reflection**
-
-- **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
-
-### Exercise B2: Sensor data integration
-
-**Result**
-
-![Exercise B2 result](figures/track-b/b2_result.png)
-
-_Optional: link to your code, an output file or an online result._
-
-**Reflection**
-
-- **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
