@@ -45,7 +45,7 @@ The Digital Twin’s goal is to create an interactive 3D heritage platform that 
 
 **Who are your target audience and stakeholders?**
 
-Add one row for each stakeholder.
+
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
